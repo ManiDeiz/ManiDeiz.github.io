@@ -1,7 +1,7 @@
 # MANI DEIZ HUB catalog - written by make_hub_catalog.py, do not edit by hand
 # id	name	tagline	version	folder	zip	bytes	sha256	keep	frame
 #cards	https://manideiz.github.io/hub-cards.png	605769	9f97d8f2ae43c955ed8f8547d798ad9287fc3ba8df74934a6754931b4d8c4205
-wax-digger	Wax Digger	A record digger inside your MPC.	1.0.2	MANI DEÏZ - VST - Wax Digger	https://raw.githubusercontent.com/ManiDeiz/wax-digger/main/download/WaxDigger.zip	72275359	915725b15e8f66aab58f271b9e64a79724463fb27952dde547720e266e8a6a3c	Content/engine/discogs_token.txt;wax_log.txt;engine_log.txt	4
+wax-digger	Wax Digger	A record digger inside your MPC.	1.0.3	MANI DEÏZ - VST - Wax Digger	https://raw.githubusercontent.com/ManiDeiz/wax-digger/main/download/WaxDigger.zip	72322022	c2ac199ff8eb33756535ffdd7e3f32ccab34214c0123e52ed627a2917bb9266c	Content/engine/discogs_token.txt;wax_log.txt;engine_log.txt	4
 colourism	Colourism	A multi-effect in four colours.	1.0.0	MANI DEÏZ - VST - Colourism	https://raw.githubusercontent.com/ManiDeiz/colourism/main/download/Colourism.zip	4974467	a9de18c447767cd9157593d67240c800e48b0c0332d16439b831dfaf63c1026e		9
 eps1995	EPS1995	The reverb of an early-90s sampler.	1.1.1	MANI DEÏZ - VST - EPS1995	https://raw.githubusercontent.com/ManiDeiz/eps1995/main/download/EPS1995.zip	1074722	06d9840d82cf3320b3f2e0f059d951eb64d26950e1969874e6c2faba435865e3		10
 mpc-master	MPC Master	A whole mastering chain on one screen.	1.0.1	MANI DEÏZ - VST - MPC Master	https://raw.githubusercontent.com/ManiDeiz/mpc-master/main/download/MPC-Master.zip	841063	87d2b2f10b98cf679b60feb66a472c8eea66dab7e6bfbc9572bb7e2deef53c9e		2
