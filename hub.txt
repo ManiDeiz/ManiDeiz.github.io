@@ -1,6 +1,6 @@
 # MANI DEIZ HUB catalog - written by make_hub_catalog.py, do not edit by hand
 # id	name	tagline	version	folder	zip	bytes	sha256	keep	frame
-#cards	https://manideiz.github.io/hub-cards.png	605769	9f97d8f2ae43c955ed8f8547d798ad9287fc3ba8df74934a6754931b4d8c4205
+#cards	https://manideiz.github.io/hub-cards.png	657578	c8165bad766185ce174c965602316eb9c922641e1749c18581bbabaa6621e5a1
 wax-digger	Wax Digger	A record digger inside your MPC.	1.0.3	MANI DEÏZ - VST - Wax Digger	https://raw.githubusercontent.com/ManiDeiz/wax-digger/main/download/WaxDigger.zip	72322022	c2ac199ff8eb33756535ffdd7e3f32ccab34214c0123e52ed627a2917bb9266c	Content/engine/discogs_token.txt;wax_log.txt;engine_log.txt	4
 colourism	Colourism	A multi-effect in four colours.	1.0.0	MANI DEÏZ - VST - Colourism	https://raw.githubusercontent.com/ManiDeiz/colourism/main/download/Colourism.zip	4974467	a9de18c447767cd9157593d67240c800e48b0c0332d16439b831dfaf63c1026e		9
 eps1995	EPS1995	The reverb of an early-90s sampler.	1.1.1	MANI DEÏZ - VST - EPS1995	https://raw.githubusercontent.com/ManiDeiz/eps1995/main/download/EPS1995.zip	1074722	06d9840d82cf3320b3f2e0f059d951eb64d26950e1969874e6c2faba435865e3		10
@@ -9,4 +9,5 @@ deluxe-eq	Deluxe EQ	A 7-band EQ you play with your finger.	1.0.1	MANI DEÏZ - VS
 live-rooms	Live Rooms	Real rooms and echo chambers around your sounds.	1.0.2	MANI DEÏZ - VST - Live Rooms	https://raw.githubusercontent.com/ManiDeiz/rooms/main/download/Live-Rooms.zip	65173554	9b9bf762be1fc5fd09a034bff5a796e764d9caef885120c75170bf557888e306		5
 amp-rig	Amp Rig	A whole guitar and bass rig in one insert.	1.1.0	MANI DEÏZ - VST - Amp Rig	https://raw.githubusercontent.com/ManiDeiz/amp-rig/main/download/Amp-Rig.zip	1551461	b63281775f2e0fe01e5ee53726fe326a2a12ad2277d578c7dd6a2cb987822018		7
 vinyl-crackle	Vinyl Crackle	Endless vinyl crackle from real records.	1.0.3	MANI DEÏZ - VST - Vinyl Crackle	https://raw.githubusercontent.com/ManiDeiz/vinyl-crackle/main/download/Vinyl-Crackle.zip	21831400	3caf0e8945156df88a6f15d6fccedcaa27e31c7b167ab72199c68b99fd220dd0		11
+mani-deiz-drums	Mani Deïz Drums	Drums made on the fly: every tap a new sound.	1.9.0	MANI DEÏZ - VST - Mani Deïz Drums	https://raw.githubusercontent.com/ManiDeiz/mani-deiz-drums/main/download/Mani-Deiz-Drums.zip	2849538	52721213e7e0b1de76bc0bf644f4eb5516645f7615fe1acb0d446c46cf53fbe3		12
 hub	Mani Deïz Hub	Installs and updates these plugins.	1.1.8	MANI DEÏZ - VST - Mani Deïz Hub	https://raw.githubusercontent.com/ManiDeiz/Hub/main/download/Mani%20Deiz%20-%20Hub.zip	1917770	960ebcbc9aa47f273e3fc0643864534d1405bddb0122258933b4ea7736d381cc	hub_log.txt	8
